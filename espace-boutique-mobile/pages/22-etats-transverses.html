@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etats Transverses - Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Etats transverses</h1>
+            <p>Chargement, vide, erreur, succes</p>
+          </div>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <article class="card">
+          <h2 class="section-title">Etat chargement</h2>
+          <div class="chart-placeholder">Chargement en cours...</div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Etat vide</h2>
+          <p class="hint">Aucune donnee disponible pour ce filtre.</p>
+          <div class="row">
+            <button class="btn secondary" type="button">Reinitialiser</button>
+            <button class="btn ghost" type="button">Rafraichir</button>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Etat erreur</h2>
+          <p class="hint">Impossible de charger les donnees. Verifiez la connexion.</p>
+          <div class="row">
+            <button class="btn primary" type="button">Reessayer</button>
+            <button class="btn ghost" type="button">Support</button>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Toast / Confirmation</h2>
+          <div class="list">
+            <div class="list-item">
+              <div class="item-top">
+                <p class="item-title">Operation reussie</p>
+                <span class="badge success">Succes</span>
+              </div>
+            </div>
+            <div class="list-item">
+              <div class="item-top">
+                <p class="item-title">Suppression irreversible</p>
+                <span class="badge danger">Danger</span>
+              </div>
+              <div class="row">
+                <button class="btn secondary" type="button">Annuler</button>
+                <button class="btn" style="background:#dc2626;color:#fff" type="button">Confirmer</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

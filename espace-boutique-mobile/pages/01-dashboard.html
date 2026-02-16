@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Boutique - Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Dashboard boutique</h1>
+            <p>Vue rapide de la journee</p>
+          </div>
+          <a class="icon-btn" href="./02-navigation-mobile.html">≡</a>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <div class="kpi-grid">
+          <article class="kpi">
+            <small>Chiffre d'affaires</small>
+            <strong>458 000 F</strong>
+          </article>
+          <article class="kpi success">
+            <small>Commandes</small>
+            <strong>128</strong>
+          </article>
+          <article class="kpi warning">
+            <small>Stock bas</small>
+            <strong>18</strong>
+          </article>
+          <article class="kpi danger">
+            <small>Expires</small>
+            <strong>6</strong>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Performance</h2>
+          <div class="chart-placeholder">Placeholder graphique ventes / mois</div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <div class="topbar-row" style="padding: 0">
+            <h2 class="section-title" style="margin: 0">Commandes recentes</h2>
+            <button class="btn ghost" type="button">Voir tout</button>
+          </div>
+          <div class="list">
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">#000234 - Kossi A.</p>
+                  <p class="item-sub">3 articles • 09:42</p>
+                </div>
+                <span class="badge success">Livree</span>
+              </div>
+            </div>
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">#000235 - Sika M.</p>
+                  <p class="item-sub">2 articles • 10:03</p>
+                </div>
+                <span class="badge warning">En cours</span>
+              </div>
+            </div>
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">#000236 - Mensah T.</p>
+                  <p class="item-sub">1 article • 10:11</p>
+                </div>
+                <span class="badge danger">Annulee</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <div class="card">
+          <h2 class="section-title">Actions rapides</h2>
+          <div class="row wrap">
+            <button class="btn primary" type="button">+ Produit</button>
+            <button class="btn secondary" type="button">Commande</button>
+            <button class="btn ghost" type="button">Reassort</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

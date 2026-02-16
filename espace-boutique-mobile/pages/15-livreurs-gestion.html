@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Livreurs - Gestion Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Livreurs</h1>
+            <p>Affiliation et suivi</p>
+          </div>
+          <button class="btn primary" type="button">+ Assigner</button>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <div class="kpi-grid">
+          <article class="kpi">
+            <small>Total livreurs</small>
+            <strong>24</strong>
+          </article>
+          <article class="kpi success">
+            <small>Actifs</small>
+            <strong>19</strong>
+          </article>
+          <article class="kpi">
+            <small>Independants</small>
+            <strong>7</strong>
+          </article>
+          <article class="kpi warning">
+            <small>En attente</small>
+            <strong>3</strong>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <input class="search" type="text" placeholder="Rechercher nom, email, telephone..." />
+
+        <div class="divider"></div>
+
+        <div class="filters">
+          <button class="chip active" type="button">Tous</button>
+          <button class="chip" type="button">Actifs</button>
+          <button class="chip" type="button">Affilies</button>
+          <button class="chip" type="button">Independants</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="list">
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Afi Dossou</p>
+                <p class="item-sub">+229 01 90 00 00 00</p>
+              </div>
+              <span class="badge success">Affilie</span>
+            </div>
+            <div class="meta-row">
+              <small class="item-sub">Disponibilite: active</small>
+              <div class="row">
+                <button class="btn ghost" type="button">Profil</button>
+                <button class="btn secondary" type="button">Desaffilier</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Komlan Yao</p>
+                <p class="item-sub">komlan@mail.com</p>
+              </div>
+              <span class="badge warning">En attente</span>
+            </div>
+            <div class="meta-row">
+              <small class="item-sub">Documents a verifier</small>
+              <div class="row">
+                <button class="btn ghost" type="button">Voir docs</button>
+                <button class="btn primary" type="button">Valider</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Sena Tossa</p>
+                <p class="item-sub">+228 90 11 22 33</p>
+              </div>
+              <span class="badge">Independant</span>
+            </div>
+            <div class="meta-row">
+              <small class="item-sub">Derniere course: hier</small>
+              <div class="row">
+                <button class="btn ghost" type="button">Profil</button>
+                <button class="btn secondary" type="button">Proposer affiliation</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

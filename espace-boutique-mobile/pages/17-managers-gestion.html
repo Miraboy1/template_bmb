@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Managers - Gestion Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Managers</h1>
+            <p>Utilisateurs delegues de la boutique</p>
+          </div>
+          <button class="btn primary" type="button">+ Ajouter</button>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <input class="search" type="text" placeholder="Rechercher manager..." />
+
+        <div class="divider"></div>
+
+        <div class="list">
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Agossou M.</p>
+                <p class="item-sub">agossou@bmb.com • +229 01 99 00 00</p>
+              </div>
+              <span class="badge success">Actif</span>
+            </div>
+            <div class="meta-row">
+              <small class="item-sub">Permissions: Produits, Commandes</small>
+              <div class="row">
+                <button class="btn secondary" type="button">Editer</button>
+                <button class="btn ghost" type="button">Permissions</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Kokou D.</p>
+                <p class="item-sub">kokou@bmb.com • +228 90 11 33 55</p>
+              </div>
+              <span class="badge warning">Suspendu</span>
+            </div>
+            <div class="meta-row">
+              <small class="item-sub">Permissions: Commandes</small>
+              <div class="row">
+                <button class="btn secondary" type="button">Reactiver</button>
+                <button class="btn ghost" type="button">Editer</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Creation rapide</h2>
+          <div class="field">
+            <label for="manager-name">Nom complet</label>
+            <input id="manager-name" class="input" type="text" placeholder="Ex: Kodjo Mensah" />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="manager-mail">Email</label>
+            <input id="manager-mail" class="input" type="email" placeholder="Ex: manager@bmb.com" />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="manager-phone">Telephone</label>
+            <input id="manager-phone" class="input" type="tel" placeholder="+229 ..." />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="manager-role">Permissions principales</label>
+            <select id="manager-role" class="select">
+              <option>Produits + Commandes</option>
+              <option>Commandes uniquement</option>
+              <option>Lecture seulement</option>
+            </select>
+          </div>
+          <div class="divider"></div>
+          <button class="btn primary" type="button">Creer manager</button>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

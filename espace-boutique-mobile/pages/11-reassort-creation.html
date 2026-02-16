@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reassort - Creation Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Nouveau reassort</h1>
+            <p>Creation commande fournisseur</p>
+          </div>
+          <a class="icon-btn" href="./02-navigation-mobile.html">≡</a>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <article class="card">
+          <h2 class="section-title">Informations</h2>
+          <div class="field">
+            <label for="supplier">Fournisseur</label>
+            <select id="supplier" class="select">
+              <option>Selectionner un fournisseur</option>
+              <option>Stock Plus SARL</option>
+              <option>Agro Benin Distribution</option>
+            </select>
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="note">Notes</label>
+            <textarea id="note" class="textarea" placeholder="Informations complementaires"></textarea>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <div class="topbar-row" style="padding: 0">
+            <h2 class="section-title" style="margin: 0">Produits ajoutes</h2>
+            <button class="btn ghost" type="button">+ Produit</button>
+          </div>
+
+          <div class="list">
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">Riz parfumé 5kg</p>
+                  <p class="item-sub">Prix unitaire: 5 300 F</p>
+                </div>
+                <p class="item-price">x 20</p>
+              </div>
+              <div class="meta-row">
+                <small class="item-sub">Sous-total</small>
+                <strong>106 000 F</strong>
+              </div>
+            </div>
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">Huile 1L</p>
+                  <p class="item-sub">Prix unitaire: 2 800 F</p>
+                </div>
+                <p class="item-price">x 10</p>
+              </div>
+              <div class="meta-row">
+                <small class="item-sub">Sous-total</small>
+                <strong>28 000 F</strong>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Recapitulatif</h2>
+          <div class="meta-row">
+            <small class="item-sub">Montant total</small>
+            <strong>134 000 F</strong>
+          </div>
+          <div class="meta-row">
+            <small class="item-sub">Produits</small>
+            <strong>2</strong>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <div class="row">
+          <button class="btn secondary" type="button">Brouillon</button>
+          <button class="btn primary" type="button">Passer au paiement</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

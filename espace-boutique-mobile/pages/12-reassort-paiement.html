@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reassort - Paiement Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Paiement reassort</h1>
+            <p>Validation de la commande fournisseur</p>
+          </div>
+          <a class="icon-btn" href="./02-navigation-mobile.html">≡</a>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <article class="card">
+          <h2 class="section-title">Resume de paiement</h2>
+          <div class="meta-row">
+            <small class="item-sub">Commande</small>
+            <strong>RST-2026-0142</strong>
+          </div>
+          <div class="meta-row">
+            <small class="item-sub">Fournisseur</small>
+            <strong>Stock Plus SARL</strong>
+          </div>
+          <div class="meta-row">
+            <small class="item-sub">Montant total</small>
+            <strong>134 000 F</strong>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Methode</h2>
+          <div class="list">
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">MTN Mobile Money</p>
+                  <p class="item-sub">Paiement instantane</p>
+                </div>
+                <span class="badge success">Selectionnee</span>
+              </div>
+            </div>
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">Moov Money</p>
+                  <p class="item-sub">Paiement instantane</p>
+                </div>
+                <button class="btn ghost" type="button">Choisir</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Informations client</h2>
+          <div class="field">
+            <label for="first-name">Prenom</label>
+            <input id="first-name" class="input" type="text" placeholder="Ex: Kossi" />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="last-name">Nom</label>
+            <input id="last-name" class="input" type="text" placeholder="Ex: Mensah" />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="country">Pays</label>
+            <select id="country" class="select">
+              <option>Selectionner un pays</option>
+              <option>Benin</option>
+              <option>Togo</option>
+              <option>Cote d'Ivoire</option>
+              <option>Burkina Faso</option>
+            </select>
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="phone">Numero de telephone</label>
+            <input id="phone" class="input" type="tel" placeholder="Ex: +229 01 90 00 00 00" />
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <div class="row">
+          <button class="btn secondary" type="button">Retour</button>
+          <button class="btn primary" type="button">Valider paiement</button>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

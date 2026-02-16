@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photocopie - Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Photocopie</h1>
+            <p>Operations et tarification</p>
+          </div>
+          <button class="btn primary" type="button">+ Operation</button>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <div class="kpi-grid">
+          <article class="kpi">
+            <small>Operations</small>
+            <strong>63</strong>
+          </article>
+          <article class="kpi">
+            <small>Pages imprimees</small>
+            <strong>1 284</strong>
+          </article>
+          <article class="kpi success">
+            <small>Revenu total</small>
+            <strong>192 600 F</strong>
+          </article>
+          <article class="kpi warning">
+            <small>Ticket moyen</small>
+            <strong>3 050 F</strong>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <div class="topbar-row" style="padding: 0">
+            <h2 class="section-title" style="margin: 0">Tarifs rapides</h2>
+            <button class="btn ghost" type="button">Modifier</button>
+          </div>
+          <div class="list">
+            <div class="list-item">
+              <div class="item-top">
+                <p class="item-title">Noir & blanc</p>
+                <p class="item-price">50 F / page</p>
+              </div>
+            </div>
+            <div class="list-item">
+              <div class="item-top">
+                <p class="item-title">Couleur</p>
+                <p class="item-price">150 F / page</p>
+              </div>
+            </div>
+            <div class="list-item">
+              <div class="item-top">
+                <p class="item-title">Recto-verso</p>
+                <p class="item-price">80 F / page</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Nouvelle operation</h2>
+          <div class="field">
+            <label for="type">Type</label>
+            <select id="type" class="select">
+              <option>Noir & blanc</option>
+              <option>Couleur</option>
+              <option>Recto-verso</option>
+            </select>
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="pages">Nombre de pages</label>
+            <input id="pages" class="input" type="number" placeholder="Ex: 12" />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="notes">Notes</label>
+            <textarea id="notes" class="textarea" placeholder="Optionnel"></textarea>
+          </div>
+          <div class="divider"></div>
+          <div class="meta-row">
+            <small class="item-sub">Montant calcule</small>
+            <strong>600 F</strong>
+          </div>
+          <div class="divider"></div>
+          <button class="btn primary" type="button">Enregistrer operation</button>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

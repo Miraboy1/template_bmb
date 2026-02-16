@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canal - Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Canal</h1>
+            <p>Abonnements, decodeurs et formules</p>
+          </div>
+          <button class="btn primary" type="button">+ Abonnement</button>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <div class="kpi-grid">
+          <article class="kpi">
+            <small>Comptes Canal</small>
+            <strong>38</strong>
+          </article>
+          <article class="kpi success">
+            <small>Actifs</small>
+            <strong>31</strong>
+          </article>
+          <article class="kpi warning">
+            <small>A renouveler</small>
+            <strong>5</strong>
+          </article>
+          <article class="kpi">
+            <small>Revenu du mois</small>
+            <strong>286 000 F</strong>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="filters">
+          <button class="chip active" type="button">Comptes</button>
+          <button class="chip" type="button">Formules</button>
+          <button class="chip" type="button">Decodeurs</button>
+          <button class="chip" type="button">Reabonnements</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Comptes recents</h2>
+          <div class="list">
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">Client: Afi Dossou</p>
+                  <p class="item-sub">ID decodeur: DEC-00124</p>
+                </div>
+                <span class="badge success">Actif</span>
+              </div>
+              <div class="meta-row">
+                <small class="item-sub">Expire le: 02/03/2026</small>
+                <button class="btn ghost" type="button">Reabonner</button>
+              </div>
+            </div>
+
+            <div class="list-item">
+              <div class="item-top">
+                <div>
+                  <p class="item-title">Client: Kodjo Mensah</p>
+                  <p class="item-sub">ID decodeur: DEC-00158</p>
+                </div>
+                <span class="badge warning">Bientot expire</span>
+              </div>
+              <div class="meta-row">
+                <small class="item-sub">Expire le: 18/02/2026</small>
+                <button class="btn primary" type="button">Renouveler</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="divider"></div>
+
+        <article class="card">
+          <h2 class="section-title">Formule rapide</h2>
+          <div class="field">
+            <label for="formula">Formule</label>
+            <select id="formula" class="select">
+              <option>Access - 6 000 F</option>
+              <option>Evasion - 13 000 F</option>
+              <option>Tout Canal - 28 000 F</option>
+            </select>
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="decoder">Numero decodeur</label>
+            <input id="decoder" class="input" type="text" placeholder="Ex: DEC-00158" />
+          </div>
+          <div class="divider"></div>
+          <button class="btn primary" type="button">Valider abonnement</button>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

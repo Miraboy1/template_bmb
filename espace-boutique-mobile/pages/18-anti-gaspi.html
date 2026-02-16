@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anti-Gaspi - Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Anti-gaspi</h1>
+            <p>Produits a ecouler rapidement</p>
+          </div>
+          <button class="btn primary" type="button">+ Ajouter</button>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <div class="kpi-grid">
+          <article class="kpi">
+            <small>Produits anti-gaspi</small>
+            <strong>21</strong>
+          </article>
+          <article class="kpi warning">
+            <small>Remise moyenne</small>
+            <strong>28%</strong>
+          </article>
+          <article class="kpi danger">
+            <small>Expire bientot</small>
+            <strong>7</strong>
+          </article>
+          <article class="kpi success">
+            <small>Economies clients</small>
+            <strong>47 800 F</strong>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <input class="search" type="text" placeholder="Rechercher un produit anti-gaspi..." />
+
+        <div class="divider"></div>
+
+        <div class="filters">
+          <button class="chip active" type="button">Tous</button>
+          <button class="chip" type="button">-10% a -20%</button>
+          <button class="chip" type="button">-20% a -40%</button>
+          <button class="chip" type="button">Expire < 3 jours</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="list">
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Yaourt nature</p>
+                <p class="item-sub">Expire: 17/02/2026</p>
+              </div>
+              <p class="item-price">700 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge warning">-30% (1 000 F)</span>
+              <div class="row">
+                <button class="btn secondary" type="button">Editer</button>
+                <button class="btn ghost" type="button">Retirer</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Pain de mie</p>
+                <p class="item-sub">Expire: 16/02/2026</p>
+              </div>
+              <p class="item-price">560 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge danger">-44% (1 000 F)</span>
+              <div class="row">
+                <button class="btn secondary" type="button">Editer</button>
+                <button class="btn ghost" type="button">Retirer</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reassort - Liste Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Reassort</h1>
+            <p>Suivi commandes fournisseurs</p>
+          </div>
+          <a class="btn primary" href="./11-reassort-creation.html">+ Nouveau</a>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./09-fournisseur-produits.html">Produits fournisseur</a>
+          <a class="active" href="./10-reassort-liste.html">Reassort liste</a>
+          <a href="./11-reassort-creation.html">Creation</a>
+        </nav>
+
+        <div class="list">
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">RST-2026-0142</p>
+                <p class="item-sub">Stock Plus SARL • 16/02/2026</p>
+              </div>
+              <p class="item-price">134 000 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge warning">En attente</span>
+              <a class="btn ghost" href="./12-reassort-paiement.html">Payer</a>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">RST-2026-0139</p>
+                <p class="item-sub">Agro Benin Distribution • 14/02/2026</p>
+              </div>
+              <p class="item-price">89 600 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge success">Livree</span>
+              <button class="btn ghost" type="button">Voir detail</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="pager">
+          <a class="btn secondary" href="./09-fournisseur-produits.html">Precedent</a>
+          <a class="btn primary" href="./11-reassort-creation.html">Suivant</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

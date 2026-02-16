@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commandes - Liste Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Commandes</h1>
+            <p>Suivi des commandes clients</p>
+          </div>
+          <a class="icon-btn" href="./02-navigation-mobile.html">≡</a>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <div class="kpi-grid">
+          <article class="kpi">
+            <small>Total</small>
+            <strong>128</strong>
+          </article>
+          <article class="kpi warning">
+            <small>En attente</small>
+            <strong>14</strong>
+          </article>
+          <article class="kpi success">
+            <small>Livrees</small>
+            <strong>95</strong>
+          </article>
+          <article class="kpi danger">
+            <small>Annulees</small>
+            <strong>6</strong>
+          </article>
+        </div>
+
+        <div class="divider"></div>
+
+        <input class="search" type="text" placeholder="Rechercher #commande ou client..." />
+
+        <div class="divider"></div>
+
+        <div class="filters">
+          <button class="chip active" type="button">Toutes</button>
+          <button class="chip" type="button">En attente</button>
+          <button class="chip" type="button">En cours</button>
+          <button class="chip" type="button">Livrees</button>
+          <button class="chip" type="button">Annulees</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="list">
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">#000234 - Kossi A.</p>
+                <p class="item-sub">Livraison • 3 articles • 09:42</p>
+              </div>
+              <p class="item-price">12 500 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge warning">En cours</span>
+              <div class="row">
+                <button class="btn ghost" type="button">Detail</button>
+                <button class="btn secondary" type="button">Statut</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">#000235 - Afi D.</p>
+                <p class="item-sub">Retrait boutique • 2 articles • 10:05</p>
+              </div>
+              <p class="item-price">5 400 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge success">Livree</span>
+              <div class="row">
+                <button class="btn ghost" type="button">Detail</button>
+                <button class="btn secondary" type="button">Facture</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">#000236 - Mensah T.</p>
+                <p class="item-sub">Livraison • 1 article • 10:11</p>
+              </div>
+              <p class="item-price">2 700 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge danger">Annulee</span>
+              <div class="row">
+                <button class="btn ghost" type="button">Detail</button>
+                <button class="btn secondary" type="button">Raison</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

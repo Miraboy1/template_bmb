@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Caisse - Formulaire Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Nouveau mouvement</h1>
+            <p>Creation / edition caisse</p>
+          </div>
+          <a class="icon-btn" href="./02-navigation-mobile.html">≡</a>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./13-caisse-mouvements.html">Mouvements</a>
+          <a class="active" href="./14-caisse-formulaire.html">Formulaire</a>
+        </nav>
+
+        <article class="card">
+          <div class="field">
+            <label for="type">Type</label>
+            <select id="type" class="select">
+              <option>Entree</option>
+              <option>Sortie</option>
+            </select>
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="amount">Montant</label>
+            <input id="amount" class="input" type="number" placeholder="Ex: 25000" />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" class="input" type="date" />
+          </div>
+          <div class="divider"></div>
+          <div class="field">
+            <label for="reason">Motif</label>
+            <textarea id="reason" class="textarea" placeholder="Ex: depot caisse principale"></textarea>
+          </div>
+          <div class="divider"></div>
+          <div class="row">
+            <button class="btn secondary" type="button">Annuler</button>
+            <button class="btn primary" type="button">Enregistrer</button>
+          </div>
+        </article>
+
+        <div class="pager">
+          <a class="btn secondary" href="./13-caisse-mouvements.html">Precedent</a>
+          <a class="btn primary" href="./15-livreurs-gestion.html">Suivant</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

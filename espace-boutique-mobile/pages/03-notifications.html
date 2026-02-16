@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notifications - Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Notifications</h1>
+            <p>Alertes et actions rapides</p>
+          </div>
+          <a class="icon-btn" href="./02-navigation-mobile.html">≡</a>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a class="active" href="./03-notifications.html">Notifications</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+        </nav>
+
+        <div class="filters">
+          <button class="chip active" type="button">Toutes</button>
+          <button class="chip" type="button">Non lues</button>
+          <button class="chip" type="button">Stocks</button>
+          <button class="chip" type="button">Commandes</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="list">
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Stock bas: Lait UHT 1L</p>
+                <p class="item-sub">Il reste 8 unites • il y a 4 min</p>
+              </div>
+              <span class="badge warning">Urgent</span>
+            </div>
+            <div class="meta-row">
+              <a class="btn ghost" href="./04-produits-liste.html">Voir produit</a>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Nouvelle commande #000239</p>
+                <p class="item-sub">Montant: 6 700 F • il y a 10 min</p>
+              </div>
+              <span class="badge success">Nouveau</span>
+            </div>
+            <div class="meta-row">
+              <a class="btn ghost" href="./07-commande-detail.html">Ouvrir</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="pager">
+          <a class="btn secondary" href="./02-navigation-mobile.html">Precedent</a>
+          <a class="btn primary" href="./04-produits-liste.html">Suivant</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

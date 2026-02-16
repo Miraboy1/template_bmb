@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produits - Liste Mobile</title>
+    <link rel="stylesheet" href="../assets/css/shop-mobile.css" />
+  </head>
+  <body>
+    <main class="mobile-shell">
+      <header class="topbar">
+        <div class="topbar-row">
+          <div>
+            <h1>Produits</h1>
+            <p>Inventaire boutique</p>
+          </div>
+          <button class="btn primary" type="button">+ Ajouter</button>
+        </div>
+      </header>
+      <section class="content">
+        <nav class="template-nav">
+          <a href="./01-dashboard.html">Dashboard</a>
+          <a href="./02-navigation-mobile.html">Navigation</a>
+          <a href="./04-produits-liste.html">Produits</a>
+          <a href="./06-commandes-liste.html">Commandes</a>
+          <a href="./16-modules-activation.html">Modules</a>
+        </nav>
+        <input class="search" type="text" placeholder="Rechercher un produit..." />
+
+        <div class="divider"></div>
+
+        <div class="filters">
+          <button class="chip active" type="button">Tous</button>
+          <button class="chip" type="button">Actifs</button>
+          <button class="chip" type="button">Stock bas</button>
+          <button class="chip" type="button">Expires</button>
+          <button class="chip" type="button">Anti-gaspi</button>
+        </div>
+
+        <div class="meta-row">
+          <small class="item-sub">48 produits trouves</small>
+          <button class="btn ghost" type="button">Filtres</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="list">
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Riz parfumé 5kg</p>
+                <p class="item-sub">Stock: 32 • Exp: 21/03/2026</p>
+              </div>
+              <p class="item-price">6 500 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge success">Actif</span>
+              <div class="row">
+                <button class="btn ghost" type="button">Voir</button>
+                <button class="btn secondary" type="button">Editer</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Lait UHT 1L</p>
+                <p class="item-sub">Stock: 8 • Exp: 17/02/2026</p>
+              </div>
+              <p class="item-price">900 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge warning">Stock bas</span>
+              <div class="row">
+                <button class="btn ghost" type="button">Voir</button>
+                <button class="btn secondary" type="button">Editer</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="list-item">
+            <div class="item-top">
+              <div>
+                <p class="item-title">Yaourt nature</p>
+                <p class="item-sub">Stock: 4 • Exp: 15/02/2026</p>
+              </div>
+              <p class="item-price">700 F</p>
+            </div>
+            <div class="meta-row">
+              <span class="badge danger">Expire</span>
+              <div class="row">
+                <button class="btn ghost" type="button">Voir</button>
+                <button class="btn secondary" type="button">Editer</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
