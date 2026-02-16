@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - Best Market Benin</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #4471c4;
+            --secondary-color: #81b918;
+            --dark-color: #1a1a1a;
+            --light-color: #f8f9fa;
+            --success-color: #81b918;
+            --text-dark: #333;
+            --text-light: #666;
+            --shadow: 0 4px 12px rgba(0,0,0,0.1);
+            --shadow-hover: 0 8px 24px rgba(0,0,0,0.15);
+            --danger-color: #e74c3c;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #4471c4 0%, #81b918 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: var(--text-dark);
+            padding-bottom: 20px;
+        }
+
+        .header {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            animation: slideDown 0.5s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .back-btn {
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            text-decoration: none;
+        }
+
+        .back-btn:hover {
+            transform: translateX(-5px);
+        }
+
+        .logo-container {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: var(--primary-color);
+            box-shadow: var(--shadow);
+        }
+
+        .logo-text {
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px 16px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .form-card {
+            background: white;
+            border-radius: 20px;
+            padding: 32px 24px;
+            width: 100%;
+            max-width: 500px;
+            box-shadow: var(--shadow-hover);
+            animation: scaleIn 0.5s ease-out;
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .auth-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        .form-title {
+            font-size: 24px;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .form-subtitle {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-label {
+            display: block;
+            color: var(--text-dark);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(68, 113, 196, 0.1);
+        }
+
+        .password-wrapper {
+            position: relative;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: var(--text-light);
+            transition: color 0.3s ease;
+        }
+
+        .password-toggle:hover {
+            color: var(--primary-color);
+        }
+
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+            gap: 10px;
+        }
+
+        .remember-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        .remember-group input {
+            width: 16px;
+            height: 16px;
+            accent-color: var(--primary-color);
+        }
+
+        .forgot-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+
+        .error-message {
+            min-height: 20px;
+            font-size: 13px;
+            color: var(--danger-color);
+            margin-bottom: 6px;
+            text-align: center;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, var(--primary-color), #5a84d6);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 18px 0;
+            color: var(--text-light);
+            font-size: 13px;
+        }
+
+        .divider::before,
+        .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #e0e0e0;
+        }
+
+        .google-btn {
+            width: 100%;
+            padding: 12px;
+            background: white;
+            color: #444;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .google-btn:hover {
+            border-color: #c6d4f2;
+            background: #f9fbff;
+        }
+
+        .google-icon {
+            color: #db4437;
+            font-size: 18px;
+        }
+
+        .bottom-link {
+            text-align: center;
+            margin-top: 18px;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        .bottom-link a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .bottom-link a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .logo-text {
+                font-size: 16px;
+            }
+
+            .form-card {
+                padding: 24px 18px;
+            }
+
+            .form-title {
+                font-size: 22px;
+            }
+
+            .form-options {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .forgot-link {
+                margin-left: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a class="back-btn" href="acceuil.html" aria-label="Retour a l'accueil">
+            <i class="fas fa-arrow-left"></i>
+        </a>
+        <div class="logo-container">
+            <div class="logo">
+                <i class="fas fa-shopping-bag"></i>
+            </div>
+            <div class="logo-text">Best Market Benin</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="form-card">
+            <div class="form-header">
+                <h1 class="form-title">Bon retour !</h1>
+                <p class="form-subtitle">Connectez-vous pour acceder a votre compte</p>
+            </div>
+
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label class="form-label" for="emailOrPhone">Email / Numero de telephone</label>
+                    <input class="form-control" type="text" id="emailOrPhone" placeholder="exemple@email.com ou +229..." required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="password">Mot de passe</label>
+                    <div class="password-wrapper">
+                        <input class="form-control" type="password" id="password" placeholder="Entrez votre mot de passe" minlength="6" required>
+                        <i class="fas fa-eye password-toggle" id="togglePassword"></i>
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember-group">
+                        <input type="checkbox" id="rememberMe">
+                        <span>Se souvenir de moi</span>
+                    </label>
+                    <a class="forgot-link" href="#">Mot de passe oublie ?</a>
+                </div>
+
+                <p class="error-message" id="formMessage"></p>
+
+                <button type="submit" class="submit-btn">SE CONNECTER</button>
+
+                <div class="divider">Ou continuer avec</div>
+
+                <button type="button" class="google-btn" id="googleBtn">
+                    <i class="fab fa-google google-icon"></i>
+                    Continuer avec Google
+                </button>
+            </form>
+
+            <p class="bottom-link">
+                Vous n'avez pas de compte ? <a href="inscription.html">Creer un compte</a>
+            </p>
+        </section>
+    </main>
+
+    <script>
+        const loginForm = document.getElementById('loginForm');
+        const formMessage = document.getElementById('formMessage');
+        const emailOrPhone = document.getElementById('emailOrPhone');
+        const password = document.getElementById('password');
+        const togglePassword = document.getElementById('togglePassword');
+        const googleBtn = document.getElementById('googleBtn');
+
+        togglePassword.addEventListener('click', function () {
+            const isPassword = password.type === 'password';
+            password.type = isPassword ? 'text' : 'password';
+            togglePassword.classList.toggle('fa-eye');
+            togglePassword.classList.toggle('fa-eye-slash');
+        });
+
+        loginForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            formMessage.style.color = '#e74c3c';
+            formMessage.textContent = '';
+
+            const identifier = emailOrPhone.value.trim();
+            const pass = password.value.trim();
+
+            if (!identifier) {
+                formMessage.textContent = "L'email ou le telephone est requis";
+                return;
+            }
+
+            if (!pass) {
+                formMessage.textContent = 'Le mot de passe est requis';
+                return;
+            }
+
+            if (pass.length < 6) {
+                formMessage.textContent = 'Le mot de passe doit contenir au moins 6 caracteres';
+                return;
+            }
+
+            formMessage.style.color = '#2f7a1f';
+            formMessage.textContent = 'Connexion reussie ! Redirection...';
+        });
+
+        googleBtn.addEventListener('click', function () {
+            formMessage.style.color = '#e74c3c';
+            formMessage.textContent = 'Connexion Google temporairement indisponible';
+        });
+    </script>
+</body>
+</html>

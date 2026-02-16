@@ -121,6 +121,29 @@ pzswaxç <!DOCTYPE html>
             transform: translateY(0) scale(0.98);
         }
 
+        .btn-connexion {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+
+        .btn-connexion:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .btn-connexion:active {
+            transform: translateY(0) scale(0.98);
+        }
+
         .badge {
             position: absolute;
             top: -8px;
@@ -734,8 +757,7 @@ pzswaxç <!DOCTYPE html>
     <header class="header">
         <div class="header-top">
             <div class="logo">
-                <i class="fas fa-shopping-bag"></i>
-                <span>Best Market</span>
+                <img src="bmblogo.png" alt="logo" style="width: 120px; height: auto;">
             </div>
             <div class="header-icons">
                 <div class="icon-btn">
@@ -746,6 +768,9 @@ pzswaxç <!DOCTYPE html>
                     <i class="fas fa-shopping-cart"></i>
                     <span class="badge">5</span>
                 </div>
+                <a href="login.html" class="btn-connexion">
+                    <i class="fas fa-sign-in-alt"></i> Connexion
+                </a>
                 <a href="inscription.html" class="btn-inscription">
                     <i class="fas fa-user-plus"></i> Inscription
                 </a>

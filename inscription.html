@@ -118,8 +118,8 @@
 
         /* Account Types Grid */
         .account-types {
-            display: flex;
-            flex-direction: column;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 16px;
             width: 100%;
             max-width: 600px;
@@ -129,14 +129,16 @@
         .account-card {
             background: white;
             border-radius: 16px;
-            padding: 20px 24px;
+            padding: 20px 14px;
             display: flex;
+            flex-direction: column;
             align-items: center;
-            gap: 20px;
+            gap: 12px;
             cursor: pointer;
             transition: all 0.3s ease;
             box-shadow: var(--shadow);
             animation: scaleIn 0.5s ease-out backwards;
+            text-align: center;
         }
 
         .account-card:nth-child(1) { animation-delay: 0.1s; }
@@ -156,12 +158,12 @@
         }
 
         .account-card:hover {
-            transform: translateX(8px);
+            transform: translateY(-4px);
             box-shadow: var(--shadow-hover);
         }
 
         .account-card:active {
-            transform: translateX(4px) scale(0.98);
+            transform: translateY(0) scale(0.98);
         }
 
         .account-icon {
@@ -184,7 +186,7 @@
 
         .account-info {
             flex: 1;
-            text-align: left;
+            text-align: center;
         }
 
         .account-title {
@@ -225,23 +227,23 @@
             }
 
             .account-card {
-                padding: 16px 20px;
-                gap: 16px;
+                padding: 14px 10px;
+                gap: 10px;
             }
 
             .account-icon {
-                width: 60px;
-                height: 60px;
-                min-width: 60px;
-                font-size: 28px;
+                width: 52px;
+                height: 52px;
+                min-width: 52px;
+                font-size: 22px;
             }
 
             .account-title {
-                font-size: 16px;
+                font-size: 15px;
             }
 
             .account-description {
-                font-size: 13px;
+                font-size: 12px;
             }
         }
 
@@ -318,7 +320,7 @@
         </div>
 
         <div class="footer-link">
-            Vous avez déjà un compte ? <a href="connexion.html">Connexion</a>
+            Vous avez déjà un compte ? <a href="login.html">Connexion</a>
         </div>
     </div>
 
